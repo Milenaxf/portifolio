@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>GoFly! Viagens</title>
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+        
+<body>
+
+    <header>
+
+    <img src="./imagens/ChatGPT Image 26 de fev. de 2026, 14_08_12.png" alt="Logo GoFly Viagens" height="50px" style="transform:scale(3.5) ;margin-left: 15px;">
+
+    </header>
+    <main>
+        <h1>GoFly!Viagens ✈️</h1>
+        <p>
+Você sonha, nós realizamos. Na GoFly! Viagens, cuidamos de toda a logística para que sua única preocupação seja escolher o que levar na mala. <br> 
+
+✈️ Passagens com as melhores tarifas. <br>
+
+🏨 Hospedagens selecionadas. <br>
+
+🗺️ Roteiros personalizados de acordo com seu perfil. <br>
+
+📞 Suporte total durante toda a viagem. <br>
+        </p>
+        <nav>
+            <ul>
+                <li><a href="#destinos">Destinos</a></li>
+                <li><a href="#pacotes">Pacotes Promocionais</a></li>
+                <li><a href="Hospedagens">Hospedagens</a></li>
+                <li><a href="#contato">Fale Conosco</a></li>
+            </ul>
+        </nav> 
+    <hr>
+
+    <section id="destinos">
+        <h2>Destinos Populares</h2>
+        <p>Explore os lugares mais visitados do ano:</p>
+        
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Cidade</th>
+                    <th>País</th>
+                    <th>Temporada</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Paris</td>
+                    <td>França</td>
+                    <td>Primavera</td>
+                </tr>
+                <tr>
+                    <td>Rio de Janeiro</td>
+                    <td>Brasil</td>
+                    <td>Verão</td>
+                </tr>
+                <tr>
+                    <td>Tóquio</td>
+                    <td>Japão</td>
+                    <td>Outono</td>
+                </tr>
+                <tr>
+                    <td>Egito</td>
+                    <td>Cairo</td>
+                    <td>Inverno</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <hr>
+
+    <section id="pacotes">
+        <h2>Pacotes em Destaque</h2>
+        
+        <h3>Maldivas Relax</h3>
+        <p>7 dias com tudo incluso em resorts sobre a água.</p>
+        <p><strong>Preço:</strong> R$ 12.000,00</p>
+        <button type="button">Reservar Agora</button> 
+
+        <h3>Expedição Aurora Boreal</h3>
+        <p>5 noites na Islândia caçando as luzes do norte.</p>
+        <p><strong>Preço:</strong> R$ 15.500,00</p>
+        <button type="button">Ver Detalhes</button>
+
+        <h3>Festival das luzes</h3>
+        <p>10 dias nos pontos turisticos da Tailandia</p>
+        <p><strong>Preço:</strong>R$13.700,00</p>
+        <button type="button">Ver Detalhes</button>
+    </section>
+
+    <hr>
+
+    
+    <hr>
+    
+   <section id="principal">
+    <h2>GoFly! Viagens!</h2>
+
+    <div class="carrossel-container">
+        <div class="carrossel">
+            <img src="./imagens/egito.webp" class="ativa">
+            <img src="./imagens/Egito2.jpg">
+            <img src="./imagens/islandia.jpg">
+            <img src="./imagens/islandia.webp">
+            <img src="./imagens/japao 2.jpg">
+            <img src="./imagens/japão.jfif">
+            <img src="./imagens/maldivas.webp">
+            <img src="./imagens/maldivas2.webp">
+            <img src="./imagens/paris.jpg">
+            <img src="./imagens/paris 2.webp">
+            <img src="./imagens/rio-de-janeiro-4.jpg">
+            <img src="./imagens/Rio2.webp">
+            <img src="./imagens/tailandia.webp">
+            <img src="./imagens/tailandia 2.jpg">
+        </div>
+
+        <div class="botoes">
+            <img src="./imagens/seta22-removebg-preview.png" onclick="retroceder()" class="seta esquerda">
+            <img src="./imagens/seta22-removebg-preview.png" onclick="avancar()" class="seta direita">
+        </div>
+    </div>
+</section>
+<section id="contato">
+        <h2>Solicite um Orçamento</h2>
+        <form action="#">
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" placeholder="Seu nome completo"><br><br>
+
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" placeholder="exemplo@email.com"><br><br>
+
+            <label for="destino_interesse">Destino de Interesse:</label><br>
+            <select id="destino_interesse" name="destino">
+                <option value="europa">Europa</option>
+                <option value="asia">Ásia</option>
+                <option value="america">Américas</option>
+                <option value="Africa">Africa</option>
+            </select><br><br>
+
+            <label for="mensagem">Mensagem:</label><br>
+            <textarea id="mensagem" name="mensagem" rows="4" cols="30"></textarea><br><br>
+
+            <input type="submit" value="Enviar Pedido">
+        </form>
+    </section>
+
+    </main>
+
+     <footer>
+    <p>&copy; 2026 GoFly! Viagens - Todos os direitos reservados.</p>
+
+    <p>
+        Siga-nos:
+        <a href="https://www.instagram.com" target="_blank">Instagram</a> |
+        <a href="https://www.facebook.com" target="_blank">Facebook</a> |
+        <a href="https://www.twitter.com" target="_blank">Twitter</a>
+    </p>
+</footer>
+ <script src="script.js"></script>
+</body>
+</html>
